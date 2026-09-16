@@ -1,12 +1,7 @@
 {
   "pack": {
-    "min_format": 80,
-    "max_format": 101,
-    "pack_format": 94,
-    "supported_formats": [
-      80,
-      101
-    ],
+    "min_format": 121,
+    "max_format": 121,
     "description": {
       "text": "Restocking Vaults",
       "color": "#d87f33"
